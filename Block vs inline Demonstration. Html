@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Block vs Inline Demonstration</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 20px;
+            background-color: #f9f9f9;
+        }
+        h1, h2 {
+            color: #333;
+        }
+        /* Styling to visually highlight block elements */
+        .block-example {
+            background-color: #ffcccc;
+            border: 2px solid #ff3333;
+            margin: 10px 0;
+            padding: 10px;
+        }
+        /* Styling to visually highlight inline elements */
+        .inline-example {
+            background-color: #ccffcc;
+            border: 2px solid #33cc33;
+            padding: 5px;
+            margin: 0 5px;
+        }
+        .container {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Concept: Block vs. Inline Elements</h1>
+
+    <div class="container">
+        <h2>1. Three &lt;div&gt; Elements (Block-level)</h2>
+        <div class="block-example">Div Element 1</div>
+        <div class="block-example">Div Element 2</div>
+        <div class="block-example">Div Element 3</div>
+    </div>
+
+    <div class="container">
+        <h2>2. Three &lt;span&gt; Elements (Inline)</h2>
+        <p>
+            This paragraph contains 
+            <span class="inline-example">Span Element 1</span>, 
+            <span class="inline-example">Span Element 2</span>, and 
+            <span class="inline-example">Span Element 3</span> sitting right next to each other.
+        </p>
+    </div>
+
+    <div class="container" style="background-color: #eef7ff; border-left: 5px solid #0066cc;">
+        <h2>3. Observations About the Difference</h2>
+        <ul>
+            <li>
+                <strong>Block Elements (&lt;div&gt;):</strong> 
+                Each <code>&lt;div&gt;</code> automatically starts on a <strong>new line</strong> and stretches to take up the <strong>full width</strong> available, stacking vertically one after another.
+            </li>
+            <li>
+                <strong>Inline Elements (&lt;span&gt;):</strong> 
+                The <code>&lt;span&gt;</code> elements do not start on a new line. They sit <strong>side-by-side on the same line</strong> and only take up as much width as their actual content requires.
+            </li>
+        </ul>
+    </div>
+
+</body>
+</html>
